@@ -17,8 +17,8 @@ class Settings(BaseSettings):
     # --- LLM provider ---------------------------------------------------------
     # provider is passed to langchain's init_chat_model: "openai", "groq",
     # "anthropic", "google_genai", "ollama", ...
-    llm_provider: str = "openai"
-    llm_model: str = "gpt-4o-mini"
+    llm_provider: str = "groq"
+    llm_model: str = "openai/gpt-oss-120b"
     temperature: float = 0.2
 
     # --- API keys (read from env; never hard-code) ----------------------------
